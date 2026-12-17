@@ -16,7 +16,8 @@
         "mcp"
       ],
       "env": {
-        "EARSHOT_THREADS": "3"
+        "EARSHOT_THREADS": "3",
+        "HF_HUB_DISABLE_XET": "1"
       }
     }
   }

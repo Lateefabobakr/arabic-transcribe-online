@@ -1,2 +1,8 @@
 .env
 __pycache__/
+
+# film render leftovers
+projects/*/out/tmp*/
+projects/*/anim/fog.png
+projects/*/anim/still_*.png
+__pycache__/
